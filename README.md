@@ -2,6 +2,8 @@
 
 Una calculadora interactiva y ligera programada en **C++** para la placa **Arduino UNO**. El proyecto se ejecuta al 100% de forma virtual utilizando únicamente el **Monitor Serial**, sin necesidad de componentes de hardware externos.
 
+<img width="1366" height="656" alt="image" src="https://github.com/user-attachments/assets/2c21c9af-d269-40ed-b5d4-a5440c082d06" />
+
 🚀 **[Probar la simulación en vivo en Wokwi](https://wokwi.com/projects/468188943815514113)**
 
 ---
